@@ -1,0 +1,45 @@
+# Node / Next.js
+node_modules
+.next
+out
+dist
+build
+
+# Env files
+.env
+.env.*
+!.env.example
+dashboard/.env
+dashboard/.env.*
+!dashboard/.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# Coverage / testing
+coverage
+.nyc_output
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform.tfstate*
+terraform/terraform.tfstate
+terraform/terraform.tfstate.*
+terraform/.terraform.lock.hcl
+
+# Docker artifacts
+*.sqlite
+*.pid
+
